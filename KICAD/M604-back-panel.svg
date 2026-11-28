@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1362 751" font-family="Overpass Mono, Consolas, ui-monospace, monospace">
+<title>M604 25 Hz Oscillator: back panel, rear view of the connectors</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="455.8" y="53.7" font-size="22.0" dominant-baseline="middle" text-anchor="middle" fill="#1F1E1C" font-weight="700">P1 · rear view</text>
+<rect x="385.8" y="103.7" width="140.0" height="534.8" fill="#E9E4D4" stroke="#6D6A63" stroke-width="3.00"/>
+<rect x="395.8" y="139.3" width="54.0" height="28.0" fill="#A52A22" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="153.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">1</text>
+<text x="383.8" y="153.3" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#A52A22">+24-V-UNREG</text>
+<rect x="461.8" y="139.3" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="153.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">A</text>
+<rect x="395.8" y="218.5" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="232.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">3</text>
+<text x="383.8" y="232.5" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">OUTPUT-1</text>
+<rect x="461.8" y="218.5" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="232.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">C</text>
+<rect x="395.8" y="258.1" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="272.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">4</text>
+<text x="383.8" y="272.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">OUTPUT-2</text>
+<rect x="461.8" y="258.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="272.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">D</text>
+<rect x="395.8" y="337.3" width="54.0" height="28.0" fill="#555555" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="351.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">6</text>
+<text x="383.8" y="351.3" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#555555">400-HZ-STRAP</text>
+<rect x="461.8" y="337.3" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="351.3" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">F</text>
+<rect x="395.8" y="376.9" width="54.0" height="28.0" fill="#555555" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="390.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">7</text>
+<text x="383.8" y="390.9" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#555555">STRAP-COMMON-(400-HZ-/-1-KHZ)</text>
+<rect x="461.8" y="376.9" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="390.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">H</text>
+<rect x="395.8" y="416.5" width="54.0" height="28.0" fill="#555555" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="430.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">8</text>
+<text x="383.8" y="430.5" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#555555">1-KHZ-STRAP</text>
+<rect x="461.8" y="416.5" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="430.5" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">J</text>
+<rect x="395.8" y="456.1" width="54.0" height="28.0" fill="#333333" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="470.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">9</text>
+<text x="383.8" y="470.1" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#333333">GROUND</text>
+<rect x="461.8" y="456.1" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="470.1" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">K</text>
+<rect x="395.8" y="495.7" width="54.0" height="28.0" fill="#333333" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="509.7" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">10</text>
+<text x="383.8" y="509.7" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#333333">24V-COMMON</text>
+<rect x="461.8" y="495.7" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="509.7" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">L</text>
+<rect x="395.8" y="535.3" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="549.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">11</text>
+<text x="383.8" y="549.4" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">OUTPUT-1</text>
+<rect x="461.8" y="535.3" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="549.4" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">M</text>
+<rect x="395.8" y="574.9" width="54.0" height="28.0" fill="#1F5F8B" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="422.8" y="588.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-weight="700">12</text>
+<text x="383.8" y="588.9" font-size="17.0" dominant-baseline="middle" text-anchor="end" fill="#1F5F8B">OUTPUT-2</text>
+<rect x="461.8" y="574.9" width="54.0" height="28.0" fill="#FFFFFF" stroke="#6D6A63" stroke-width="1.50"/>
+<text x="488.8" y="588.9" font-size="15.0" dominant-baseline="middle" text-anchor="middle" fill="#6D6A63" font-weight="700">N</text>
+<rect x="40.0" y="686.5" width="24.0" height="24.0" fill="#2E6B34" stroke="none" stroke-width="0.00"/>
+<text x="74.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">input</text>
+<rect x="280.0" y="686.5" width="24.0" height="24.0" fill="#1F5F8B" stroke="none" stroke-width="0.00"/>
+<text x="314.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">output</text>
+<rect x="520.0" y="686.5" width="24.0" height="24.0" fill="#A52A22" stroke="none" stroke-width="0.00"/>
+<text x="554.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">power</text>
+<rect x="760.0" y="686.5" width="24.0" height="24.0" fill="#333333" stroke="none" stroke-width="0.00"/>
+<text x="794.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">ground / shield</text>
+<rect x="1000.0" y="686.5" width="24.0" height="24.0" fill="#7A4E2A" stroke="none" stroke-width="0.00"/>
+<text x="1034.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">control</text>
+<rect x="1240.0" y="686.5" width="24.0" height="24.0" fill="#555555" stroke="none" stroke-width="0.00"/>
+<text x="1274.0" y="698.5" font-size="16.0" dominant-baseline="middle" text-anchor="start" fill="#1F1E1C">other</text>
+</svg>
